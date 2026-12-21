@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict rIaZO00MXDEzEs6zRiJ0yMjsBLi5H9rcG9TZAwIsAg1LyEJgm7hlKPfAEZDkdmy
+-- \restrict BVtOKdB9lciJLRdDWsoDevTlSW3WMoOfaN9x8qCqCxxJC8SNYstO85uzK3nQkXh
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -473,6 +473,6 @@ b7d4435d-293a-4a99-8e1a-f2aeef53a7ba	2026-12-15 11:21:22.836118+00	3fc8a70a-3ac6
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict rIaZO00MXDEzEs6zRiJ0yMjsBLi5H9rcG9TZAwIsAg1LyEJgm7hlKPfAEZDkdmy
+-- \unrestrict BVtOKdB9lciJLRdDWsoDevTlSW3WMoOfaN9x8qCqCxxJC8SNYstO85uzK3nQkXh
 
 RESET ALL;
