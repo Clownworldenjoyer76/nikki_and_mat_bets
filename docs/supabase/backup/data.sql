@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict QaZYwdNKPsuHGUqhXQqPgYCeJUgUtfEDua4UMJLn1v2n7dJgRYTQLJu8JlB5pJd
+-- \restrict NUhZOF31fB5zzfMRBh83QaqhDpqm1EuX2QBdDo8T6GWRXegYcecseT87Bh6SeGH
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -106,12 +106,6 @@ e0c4cce9-18b0-446f-9733-0657b4c6031b	2026-09-29 14:27:27.856356+00	2026_10_04_La
 1040d4d8-4729-4f0a-947c-8faad31fc708	2026-09-29 14:27:27.856356+00	2026_10_04_Seattle Seahawks_Los Angeles Chargers	2026	4	regular	Los Angeles Chargers	Seattle Seahawks	2026-10-04 20:25:00+00	-7.0	43.0	final	2026-10-06 10:12:16.96004+00
 81dbe018-da6d-4d78-80bb-afc69faf71db	2026-09-29 14:27:27.856356+00	2026_10_04_Carolina Panthers_Detroit Lions	2026	4	regular	Detroit Lions	Carolina Panthers	2026-10-05 00:20:00+00	3.5	50.0	final	2026-10-06 10:12:16.96004+00
 55c69a96-7136-4665-a88d-d6b4afd572d7	2026-09-29 14:27:27.856356+00	2026_10_05_New Orleans Saints_Atlanta Falcons	2026	4	regular	Atlanta Falcons	New Orleans Saints	2026-10-06 00:15:00+00	-2.5	48.0	final	2026-10-06 10:12:16.96004+00
-8b8ad3b8-e490-470d-915d-cff059bf5c1b	2026-12-22 12:24:11.755881+00	2026_12_24_Philadelphia Eagles_Houston Texans	2026	16	regular	Houston Texans	Philadelphia Eagles	2026-12-25 01:15:00+00	7.0	36.5	scheduled	2026-12-22 12:24:11.755881+00
-66171e10-63e9-4038-bdc5-70d26c4cca7a	2026-12-22 12:24:11.755881+00	2026_12_25_Chicago Bears_Green Bay Packers	2026	16	regular	Green Bay Packers	Chicago Bears	2026-12-25 18:00:00+00	-3.5	49.5	scheduled	2026-12-22 12:24:11.755881+00
-98787498-e97e-4000-a374-3518676c2425	2026-12-22 12:24:11.755881+00	2026_12_25_Denver Broncos_Buffalo Bills	2026	16	regular	Buffalo Bills	Denver Broncos	2026-12-25 21:30:00+00	3.0	51.5	scheduled	2026-12-22 12:24:11.755881+00
-e3c4e299-907e-45d2-854b-f54148a11572	2026-12-22 12:24:11.755881+00	2026_12_25_Seattle Seahawks_Los Angeles Rams	2026	16	regular	Los Angeles Rams	Seattle Seahawks	2026-12-26 01:15:00+00	-3.5	40.0	scheduled	2026-12-22 12:24:11.755881+00
-6a8f3ed9-9c2c-4a85-9c58-c750c95af76b	2026-12-22 12:24:11.755881+00	2026_12_26_Indianapolis Colts_Cincinnati Bengals	2026	16	regular	Cincinnati Bengals	Indianapolis Colts	2026-12-26 21:30:00+00	7.5	53.5	scheduled	2026-12-22 12:24:11.755881+00
-13b10487-2738-41b8-a55c-284b159fdc1e	2026-12-22 12:24:11.755881+00	2026_12_26_Minnesota Vikings_Washington Commanders	2026	16	regular	Washington Commanders	Minnesota Vikings	2026-12-27 01:00:00+00	-7.0	41.5	scheduled	2026-12-22 12:24:11.755881+00
 17ca3fdc-0110-4b73-bb9c-07b62ef227e7	2026-10-06 10:13:45.656485+00	2026_10_08_Dallas Cowboys_Tampa Bay Buccaneers	2026	5	regular	Tampa Bay Buccaneers	Dallas Cowboys	2026-10-09 00:15:00+00	-8.0	47.5	final	2026-10-13 12:02:16.120291+00
 a30cac05-7cf0-4b10-87e2-b5c5a789c05b	2026-10-06 10:13:45.656485+00	2026_10_11_Jacksonville Jaguars_Philadelphia Eagles	2026	5	regular	Philadelphia Eagles	Jacksonville Jaguars	2026-10-11 13:30:00+00	-6.5	42.5	final	2026-10-13 12:02:16.120291+00
 af46d5ba-a398-4109-8893-7279f2cbda26	2026-10-06 10:13:45.656485+00	2026_10_11_Pittsburgh Steelers_Indianapolis Colts	2026	5	regular	Indianapolis Colts	Pittsburgh Steelers	2026-10-11 17:00:00+00	-2.5	44.0	final	2026-10-13 12:02:16.120291+00
@@ -119,16 +113,9 @@ af46d5ba-a398-4109-8893-7279f2cbda26	2026-10-06 10:13:45.656485+00	2026_10_11_Pi
 4d4957d1-d423-45ff-bff1-3248bb41f043	2026-10-06 10:13:45.656485+00	2026_10_11_New York Jets_Cleveland Browns	2026	5	regular	Cleveland Browns	New York Jets	2026-10-11 17:00:00+00	-2.0	39.5	final	2026-10-13 12:02:16.120291+00
 3cf70d24-38b0-4f1b-b101-1c274a091484	2026-10-06 10:13:45.656485+00	2026_10_11_Miami Dolphins_Cincinnati Bengals	2026	5	regular	Cincinnati Bengals	Miami Dolphins	2026-10-11 17:00:00+00	7.0	42.5	final	2026-10-13 12:02:16.120291+00
 f307be55-e7cd-4307-992f-7b8938651611	2026-10-06 10:13:45.656485+00	2026_10_11_New England Patriots_Las Vegas Raiders	2026	5	regular	Las Vegas Raiders	New England Patriots	2026-10-11 17:00:00+00	-3.5	45.0	final	2026-10-13 12:02:16.120291+00
-677da67e-0a06-4be6-8b84-0d498b696a61	2026-12-22 12:24:11.755881+00	2026_12_27_Atlanta Falcons_Tampa Bay Buccaneers	2026	16	regular	Tampa Bay Buccaneers	Atlanta Falcons	2026-12-27 18:00:00+00	3.0	42.5	scheduled	2026-12-22 12:24:11.755881+00
-ce74fb1c-e0ee-4aee-9a61-f0812ca55dcc	2026-12-22 12:24:11.755881+00	2026_12_27_Pittsburgh Steelers_Carolina Panthers	2026	16	regular	Carolina Panthers	Pittsburgh Steelers	2026-12-27 18:00:00+00	3.0	42.5	scheduled	2026-12-22 12:24:11.755881+00
-c7de386f-c158-4904-ab1b-5eb68fcd37e1	2026-12-22 12:24:11.755881+00	2026_12_27_New Orleans Saints_Arizona Cardinals	2026	16	regular	Arizona Cardinals	New Orleans Saints	2026-12-27 18:00:00+00	-6.0	44.5	scheduled	2026-12-22 12:24:11.755881+00
-aad9a316-0850-488b-a84e-d127ab7f4cd7	2026-12-22 12:24:11.755881+00	2026_12_27_Baltimore Ravens_Cleveland Browns	2026	16	regular	Cleveland Browns	Baltimore Ravens	2026-12-27 18:00:00+00	-2.5	40.5	scheduled	2026-12-22 12:24:11.755881+00
-805f1a1b-7599-46a6-b046-ffdbe7a5f474	2026-12-22 12:24:11.755881+00	2026_12_27_Miami Dolphins_Los Angeles Chargers	2026	16	regular	Los Angeles Chargers	Miami Dolphins	2026-12-27 18:00:00+00	4.0	41.5	scheduled	2026-12-22 12:24:11.755881+00
-76ff81a2-0471-41d0-b88e-14e88f561095	2026-12-22 12:24:11.755881+00	2026_12_27_New York Jets_New England Patriots	2026	16	regular	New England Patriots	New York Jets	2026-12-27 18:00:00+00	-1.5	40.5	scheduled	2026-12-22 12:24:11.755881+00
-68eeabb0-c555-40ca-8d40-3afbac60e102	2026-12-22 12:24:11.755881+00	2026_12_27_Las Vegas Raiders_Tennessee Titans	2026	16	regular	Tennessee Titans	Las Vegas Raiders	2026-12-27 21:05:00+00	-2.5	51.5	scheduled	2026-12-22 12:24:11.755881+00
-1f44637d-e4ce-4f88-9e80-c5d8fd450d2d	2026-12-22 12:24:11.755881+00	2026_12_27_Kansas City Chiefs_San Francisco 49ers	2026	16	regular	San Francisco 49ers	Kansas City Chiefs	2026-12-27 21:25:00+00	3.0	47.5	scheduled	2026-12-22 12:24:11.755881+00
-c26c28bd-1a58-4854-9c41-fe9451e66b6e	2026-12-22 12:24:11.755881+00	2026_12_27_Dallas Cowboys_Jacksonville Jaguars	2026	16	regular	Jacksonville Jaguars	Dallas Cowboys	2026-12-28 01:20:00+00	3.5	54.0	scheduled	2026-12-22 12:24:11.755881+00
-f83c4ea4-ae8c-4fe4-8a71-d0acf89a5f63	2026-12-22 12:24:11.755881+00	2026_12_28_Detroit Lions_New York Giants	2026	16	regular	New York Giants	Detroit Lions	2026-12-29 01:15:00+00	-6.0	49.0	scheduled	2026-12-22 12:24:11.755881+00
+1f44637d-e4ce-4f88-9e80-c5d8fd450d2d	2026-12-22 12:24:11.755881+00	2026_12_27_Kansas City Chiefs_San Francisco 49ers	2026	16	regular	San Francisco 49ers	Kansas City Chiefs	2026-12-27 21:25:00+00	3.0	47.5	final	2026-12-29 04:34:51.743826+00
+c26c28bd-1a58-4854-9c41-fe9451e66b6e	2026-12-22 12:24:11.755881+00	2026_12_27_Dallas Cowboys_Jacksonville Jaguars	2026	16	regular	Jacksonville Jaguars	Dallas Cowboys	2026-12-28 01:20:00+00	3.5	54.0	final	2026-12-29 04:34:51.743826+00
+f83c4ea4-ae8c-4fe4-8a71-d0acf89a5f63	2026-12-22 12:24:11.755881+00	2026_12_28_Detroit Lions_New York Giants	2026	16	regular	New York Giants	Detroit Lions	2026-12-29 01:15:00+00	-6.0	49.0	final	2026-12-29 04:34:51.743826+00
 e31e98cd-855b-4502-919a-457fc9376ae1	2026-10-06 10:13:45.656485+00	2026_10_11_Washington Commanders_New York Giants	2026	5	regular	New York Giants	Washington Commanders	2026-10-11 17:00:00+00	-3.0	43.5	final	2026-10-13 12:02:16.120291+00
 c8bc4aab-7c8c-4a2a-b367-74d7cf96228c	2026-10-06 10:13:45.656485+00	2026_10_11_Tennessee Titans_Houston Texans	2026	5	regular	Houston Texans	Tennessee Titans	2026-10-11 17:00:00+00	7.0	39.5	final	2026-10-13 12:02:16.120291+00
 678ba1e2-dc5a-40e4-9cf9-7c56876cf1bc	2026-10-06 10:13:45.656485+00	2026_10_11_Green Bay Packers_Chicago Bears	2026	5	regular	Chicago Bears	Green Bay Packers	2026-10-11 17:00:00+00	3.0	45.5	final	2026-10-13 12:02:16.120291+00
@@ -179,10 +166,26 @@ e8371951-062d-4826-b599-ab88283c4720	2026-10-27 11:32:13.389271+00	2026_11_01_De
 03380ef5-a7c8-4ce3-a388-65c51eecf58e	2026-10-27 11:32:13.389271+00	2026_11_01_Miami Dolphins_New England Patriots	2026	8	regular	New England Patriots	Miami Dolphins	2026-11-01 21:25:00+00	7.5	44.5	final	2026-11-03 13:24:40.915386+00
 b1078df4-d3ff-40fd-b9b6-0a262998f0ff	2026-10-27 11:32:13.389271+00	2026_11_01_Washington Commanders_Philadelphia Eagles	2026	8	regular	Philadelphia Eagles	Washington Commanders	2026-11-02 01:20:00+00	-3.5	40.5	final	2026-11-03 13:24:40.915386+00
 937d0c43-f8f3-4233-9c47-c779f69bbb60	2026-10-27 11:32:13.389271+00	2026_11_02_Seattle Seahawks_Chicago Bears	2026	8	regular	Chicago Bears	Seattle Seahawks	2026-11-03 01:15:00+00	-3.0	46.5	final	2026-11-03 13:24:40.915386+00
+1399c48c-055a-4db7-8280-655348ceb8f8	2026-12-28 13:32:10.229384+00	2026_12_31_Cincinnati Bengals_Baltimore Ravens	2026	17	regular	Baltimore Ravens	Cincinnati Bengals	2027-01-01 01:15:00+00	-8.5	51.5	scheduled	2026-12-28 13:32:10.229384+00
+9d3dee82-398d-4c00-9b48-5233c0de77f1	2026-12-28 13:32:10.229384+00	2027_01_02_Jacksonville Jaguars_Washington Commanders	2026	17	regular	Washington Commanders	Jacksonville Jaguars	2027-01-02 21:30:00+00	-7.0	45.5	scheduled	2026-12-28 13:32:10.229384+00
+3932738f-5238-40c9-a0b2-4199d17151fe	2026-12-28 13:32:10.229384+00	2027_01_02_Los Angeles Chargers_Kansas City Chiefs	2026	17	regular	Kansas City Chiefs	Los Angeles Chargers	2027-01-03 01:00:00+00	7.5	43.5	scheduled	2026-12-28 13:32:10.229384+00
+6ad27d47-e8d7-488e-9f60-ca36da8dc255	2026-12-28 13:32:10.229384+00	2027_01_03_Tampa Bay Buccaneers_Los Angeles Rams	2026	17	regular	Los Angeles Rams	Tampa Bay Buccaneers	2027-01-03 18:00:00+00	3.5	40.0	scheduled	2026-12-28 13:32:10.229384+00
 c19c23ce-8054-42ae-a912-f3253c1bfa03	2026-11-03 13:25:34.117615+00	2026_11_05_Baltimore Ravens_Jacksonville Jaguars	2026	9	regular	Jacksonville Jaguars	Baltimore Ravens	2026-11-06 01:15:00+00	9.5	42.0	final	2026-11-10 10:57:30.318131+00
 796cd104-016c-4e06-846d-4e5bb42e141c	2026-11-03 13:25:34.117615+00	2026_11_08_Atlanta Falcons_Cincinnati Bengals	2026	9	regular	Cincinnati Bengals	Atlanta Falcons	2026-11-08 14:30:00+00	3.0	52.0	final	2026-11-10 10:57:30.318131+00
 e5a9f3fb-f999-4e56-9341-5ee352d1e85a	2026-11-03 13:25:34.117615+00	2026_11_08_New Orleans Saints_Cleveland Browns	2026	9	regular	Cleveland Browns	New Orleans Saints	2026-11-08 18:00:00+00	-2.5	43.0	final	2026-11-10 10:57:30.318131+00
 b698bffb-f047-4913-8f29-d73987cb74d1	2026-11-03 13:25:34.117615+00	2026_11_08_Miami Dolphins_Detroit Lions	2026	9	regular	Detroit Lions	Miami Dolphins	2026-11-08 18:00:00+00	7.0	50.0	final	2026-11-10 10:57:30.318131+00
+1ce4c6f6-0f5b-4eac-a22a-32faf959814a	2026-12-28 13:32:10.229384+00	2027_01_03_New York Jets_Minnesota Vikings	2026	17	regular	Minnesota Vikings	New York Jets	2027-01-03 18:00:00+00	4.0	37.5	scheduled	2026-12-28 13:32:10.229384+00
+49407c1f-840e-42be-a41a-9b2e88318d0e	2026-12-28 13:32:10.229384+00	2027_01_03_Tennessee Titans_Pittsburgh Steelers	2026	17	regular	Pittsburgh Steelers	Tennessee Titans	2027-01-03 18:00:00+00	1.5	37.5	scheduled	2026-12-28 13:32:10.229384+00
+798d2650-16d9-4660-b68a-0641ecb966d4	2026-12-28 13:32:10.229384+00	2027_01_03_Dallas Cowboys_New York Giants	2026	17	regular	New York Giants	Dallas Cowboys	2027-01-03 18:00:00+00	-2.5	52.5	scheduled	2026-12-28 13:32:10.229384+00
+25012d87-8a93-4528-86b2-7af043a658ef	2026-12-28 13:32:10.229384+00	2027_01_03_Miami Dolphins_Buffalo Bills	2026	17	regular	Buffalo Bills	Miami Dolphins	2027-01-03 18:00:00+00	15.0	46.0	scheduled	2026-12-28 13:32:10.229384+00
+9cd36043-713b-481d-9420-2810e482b95a	2026-12-28 13:32:10.229384+00	2027_01_03_Cleveland Browns_Indianapolis Colts	2026	17	regular	Indianapolis Colts	Cleveland Browns	2027-01-03 18:00:00+00	-4.5	39.5	scheduled	2026-12-28 13:32:10.229384+00
+2e17278c-0130-4c65-ba7d-d8ffd65d7d9c	2026-12-28 13:32:10.229384+00	2027_01_03_Atlanta Falcons_New Orleans Saints	2026	17	regular	New Orleans Saints	Atlanta Falcons	2027-01-03 18:00:00+00	3.0	44.5	scheduled	2026-12-28 13:32:10.229384+00
+9eade0ce-f7fb-4414-8495-58bda7d2f66c	2026-12-28 13:32:10.229384+00	2027_01_03_Carolina Panthers_Seattle Seahawks	2026	17	regular	Seattle Seahawks	Carolina Panthers	2027-01-03 18:00:00+00	3.5	45.5	scheduled	2026-12-28 13:32:10.229384+00
+3c1a768b-e72c-4d28-a76e-a3af9ad2df49	2026-12-28 13:32:10.229384+00	2027_01_03_Arizona Cardinals_Las Vegas Raiders	2026	17	regular	Las Vegas Raiders	Arizona Cardinals	2027-01-03 21:05:00+00	6.0	46.5	scheduled	2026-12-28 13:32:10.229384+00
+8d42dbf4-2200-420a-a65d-6e80a94160ed	2026-12-28 13:32:10.229384+00	2027_01_03_Chicago Bears_Detroit Lions	2026	17	regular	Detroit Lions	Chicago Bears	2027-01-03 21:25:00+00	-3.5	51.0	scheduled	2026-12-28 13:32:10.229384+00
+270b0461-655f-460f-b5eb-20b8f48939e6	2026-12-28 13:32:10.229384+00	2027_01_03_San Francisco 49ers_Philadelphia Eagles	2026	17	regular	Philadelphia Eagles	San Francisco 49ers	2027-01-03 21:25:00+00	-17.5	44.5	scheduled	2026-12-28 13:32:10.229384+00
+331f0f2c-6179-47de-8cc9-500afc036662	2026-12-28 13:32:10.229384+00	2027_01_03_New England Patriots_Denver Broncos	2026	17	regular	Denver Broncos	New England Patriots	2027-01-04 01:20:00+00	3.5	38.5	scheduled	2026-12-28 13:32:10.229384+00
+5e0c3605-6005-4cbb-b851-ecb83b07c46b	2026-12-28 13:32:10.229384+00	2027_01_04_Green Bay Packers_Houston Texans	2026	17	regular	Houston Texans	Green Bay Packers	2027-01-05 01:15:00+00	-3.5	45.0	scheduled	2026-12-28 13:32:10.229384+00
 92b20ec1-9959-405e-a579-6bef0828f627	2026-11-03 13:25:34.117615+00	2026_11_08_Washington Commanders_Los Angeles Rams	2026	9	regular	Los Angeles Rams	Washington Commanders	2026-11-08 18:00:00+00	6.0	47.0	final	2026-11-10 10:57:30.318131+00
 e80038ec-5c03-4846-8b17-cafc320111b1	2026-11-03 13:25:34.117615+00	2026_11_08_Indianapolis Colts_Dallas Cowboys	2026	9	regular	Dallas Cowboys	Indianapolis Colts	2026-11-08 18:00:00+00	6.5	51.0	final	2026-11-10 10:57:30.318131+00
 d6a9d016-4ee6-48a3-be0f-65174252e7a0	2026-11-03 13:25:34.117615+00	2026_11_08_Philadelphia Eagles_New York Giants	2026	9	regular	New York Giants	Philadelphia Eagles	2026-11-08 18:00:00+00	3.0	39.0	final	2026-11-10 10:57:30.318131+00
@@ -202,12 +205,25 @@ f4951b82-6e50-4b41-bb13-df77b0567791	2026-11-03 13:25:34.117615+00	2026_11_08_Ne
 b19f3b31-99c0-4586-8383-946b31d3687f	2026-11-03 13:25:34.117615+00	2026_11_08_Seattle Seahawks_Arizona Cardinals	2026	9	regular	Arizona Cardinals	Seattle Seahawks	2026-11-08 21:25:00+00	-11.5	45.0	final	2026-11-10 10:57:30.318131+00
 68c7d61e-4d03-475b-8539-1cd3fd37cfe3	2026-11-03 13:25:34.117615+00	2026_11_08_Chicago Bears_Tampa Bay Buccaneers	2026	9	regular	Tampa Bay Buccaneers	Chicago Bears	2026-11-09 01:20:00+00	-5.0	47.0	final	2026-11-10 10:57:30.318131+00
 8bf23243-3bbe-40e8-9e85-741995452d8c	2026-11-03 13:25:34.117615+00	2026_11_09_Minnesota Vikings_Buffalo Bills	2026	9	regular	Buffalo Bills	Minnesota Vikings	2026-11-10 01:15:00+00	3.5	45.5	final	2026-11-10 10:57:30.318131+00
+8b8ad3b8-e490-470d-915d-cff059bf5c1b	2026-12-22 12:24:11.755881+00	2026_12_24_Philadelphia Eagles_Houston Texans	2026	16	regular	Houston Texans	Philadelphia Eagles	2026-12-25 01:15:00+00	7.0	36.5	final	2026-12-29 04:34:51.743826+00
+66171e10-63e9-4038-bdc5-70d26c4cca7a	2026-12-22 12:24:11.755881+00	2026_12_25_Chicago Bears_Green Bay Packers	2026	16	regular	Green Bay Packers	Chicago Bears	2026-12-25 18:00:00+00	-3.5	49.5	final	2026-12-29 04:34:51.743826+00
+98787498-e97e-4000-a374-3518676c2425	2026-12-22 12:24:11.755881+00	2026_12_25_Denver Broncos_Buffalo Bills	2026	16	regular	Buffalo Bills	Denver Broncos	2026-12-25 21:30:00+00	3.0	51.5	final	2026-12-29 04:34:51.743826+00
+e3c4e299-907e-45d2-854b-f54148a11572	2026-12-22 12:24:11.755881+00	2026_12_25_Seattle Seahawks_Los Angeles Rams	2026	16	regular	Los Angeles Rams	Seattle Seahawks	2026-12-26 01:15:00+00	-3.5	40.0	final	2026-12-29 04:34:51.743826+00
+6a8f3ed9-9c2c-4a85-9c58-c750c95af76b	2026-12-22 12:24:11.755881+00	2026_12_26_Indianapolis Colts_Cincinnati Bengals	2026	16	regular	Cincinnati Bengals	Indianapolis Colts	2026-12-26 21:30:00+00	7.5	53.5	final	2026-12-29 04:34:51.743826+00
+13b10487-2738-41b8-a55c-284b159fdc1e	2026-12-22 12:24:11.755881+00	2026_12_26_Minnesota Vikings_Washington Commanders	2026	16	regular	Washington Commanders	Minnesota Vikings	2026-12-27 01:00:00+00	-7.0	41.5	final	2026-12-29 04:34:51.743826+00
+677da67e-0a06-4be6-8b84-0d498b696a61	2026-12-22 12:24:11.755881+00	2026_12_27_Atlanta Falcons_Tampa Bay Buccaneers	2026	16	regular	Tampa Bay Buccaneers	Atlanta Falcons	2026-12-27 18:00:00+00	3.0	42.5	final	2026-12-29 04:34:51.743826+00
+ce74fb1c-e0ee-4aee-9a61-f0812ca55dcc	2026-12-22 12:24:11.755881+00	2026_12_27_Pittsburgh Steelers_Carolina Panthers	2026	16	regular	Carolina Panthers	Pittsburgh Steelers	2026-12-27 18:00:00+00	3.0	42.5	final	2026-12-29 04:34:51.743826+00
+c7de386f-c158-4904-ab1b-5eb68fcd37e1	2026-12-22 12:24:11.755881+00	2026_12_27_New Orleans Saints_Arizona Cardinals	2026	16	regular	Arizona Cardinals	New Orleans Saints	2026-12-27 18:00:00+00	-6.0	44.5	final	2026-12-29 04:34:51.743826+00
+aad9a316-0850-488b-a84e-d127ab7f4cd7	2026-12-22 12:24:11.755881+00	2026_12_27_Baltimore Ravens_Cleveland Browns	2026	16	regular	Cleveland Browns	Baltimore Ravens	2026-12-27 18:00:00+00	-2.5	40.5	final	2026-12-29 04:34:51.743826+00
+805f1a1b-7599-46a6-b046-ffdbe7a5f474	2026-12-22 12:24:11.755881+00	2026_12_27_Miami Dolphins_Los Angeles Chargers	2026	16	regular	Los Angeles Chargers	Miami Dolphins	2026-12-27 18:00:00+00	4.0	41.5	final	2026-12-29 04:34:51.743826+00
 5c9d2373-55f0-43ad-91c9-3d3511a66b9f	2026-11-10 10:54:01.16913+00	2026_11_15_Green Bay Packers_Minnesota Vikings	2026	10	regular	Minnesota Vikings	Green Bay Packers	2026-11-15 18:00:00+00	-3.5	42.0	final	2026-11-17 12:14:40.603738+00
 c39174e8-b867-4841-8c4e-eceb918546b0	2026-11-10 10:54:01.16913+00	2026_11_15_Las Vegas Raiders_Seattle Seahawks	2026	10	regular	Seattle Seahawks	Las Vegas Raiders	2026-11-15 21:05:00+00	3.5	43.0	final	2026-11-17 12:14:40.603738+00
 b55df3f1-7352-47af-9224-297b82057834	2026-11-10 10:54:01.16913+00	2026_11_15_Arizona Cardinals_Los Angeles Rams	2026	10	regular	Los Angeles Rams	Arizona Cardinals	2026-11-15 21:05:00+00	9.5	39.5	final	2026-11-17 12:14:40.603738+00
 5dcc6ffe-2bd7-4b3e-9b88-f2ec9d7f9e7b	2026-11-10 10:54:01.16913+00	2026_11_15_Dallas Cowboys_San Francisco 49ers	2026	10	regular	San Francisco 49ers	Dallas Cowboys	2026-11-15 21:25:00+00	4.5	56.0	final	2026-11-17 12:14:40.603738+00
 6537de89-31da-4aa5-9ac8-dae3e926c110	2026-11-10 10:54:01.16913+00	2026_11_15_Cincinnati Bengals_Pittsburgh Steelers	2026	10	regular	Pittsburgh Steelers	Cincinnati Bengals	2026-11-16 01:20:00+00	-3.5	48.5	final	2026-11-17 12:14:40.603738+00
 2ccfa600-eefa-4700-b608-52e5b63fc540	2026-11-10 10:54:01.16913+00	2026_11_16_Baltimore Ravens_Los Angeles Chargers	2026	10	regular	Los Angeles Chargers	Baltimore Ravens	2026-11-17 01:15:00+00	-5.0	38.5	final	2026-11-17 12:14:40.603738+00
+76ff81a2-0471-41d0-b88e-14e88f561095	2026-12-22 12:24:11.755881+00	2026_12_27_New York Jets_New England Patriots	2026	16	regular	New England Patriots	New York Jets	2026-12-27 18:00:00+00	-1.5	40.5	final	2026-12-29 04:34:51.743826+00
+68eeabb0-c555-40ca-8d40-3afbac60e102	2026-12-22 12:24:11.755881+00	2026_12_27_Las Vegas Raiders_Tennessee Titans	2026	16	regular	Tennessee Titans	Las Vegas Raiders	2026-12-27 21:05:00+00	-2.5	51.5	final	2026-12-29 04:34:51.743826+00
 8b42fe92-ed15-4138-bbf7-9c0f52300af3	2026-11-17 12:13:58.46183+00	2026_11_19_Houston Texans_Indianapolis Colts	2026	11	regular	Indianapolis Colts	Houston Texans	2026-11-20 01:15:00+00	-12.0	44.5	final	2026-11-24 11:29:39.088088+00
 839dd426-76ef-4c8b-bbc6-edc4871b00ca	2026-11-17 12:13:58.46183+00	2026_11_22_Carolina Panthers_Baltimore Ravens	2026	11	regular	Baltimore Ravens	Carolina Panthers	2026-11-22 18:00:00+00	-2.5	44.0	final	2026-11-24 11:29:39.088088+00
 87280b67-cf5e-4449-9205-5c9e9e7a3c4c	2026-11-24 11:26:19.080256+00	2026_11_25_Los Angeles Rams_Green Bay Packers	2026	12	regular	Green Bay Packers	Los Angeles Rams	2026-11-26 01:00:00+00	-2.5	44.0	final	2026-12-01 10:57:27.339494+00
@@ -498,6 +514,22 @@ d7930840-a801-4d69-ba59-e47e45da638e	2026-12-22 12:23:10.210308+00	0e78cabc-20dc
 1532ea58-39c4-4c97-896d-b8c22d734504	2026-12-22 12:23:10.210308+00	7fd9d8ce-a333-4234-ad67-6356ec2ea560	28	34	final	2026-12-22 12:23:10.210308+00	\N
 5ce7c290-ee9b-4656-9466-430a801da571	2026-12-22 12:23:10.210308+00	ba2fa351-ac5f-4eba-ba4d-fb50e38c1eae	25	17	final	2026-12-22 12:23:10.210308+00	\N
 0d003415-a5bf-4e94-9951-17c37de7c472	2026-12-22 12:23:10.210308+00	0af4eae9-28c8-4348-a905-7adc39f8725c	31	21	final	2026-12-22 12:23:10.210308+00	\N
+68908f4d-fef5-4be1-89b8-4fa5628d4341	2026-12-29 04:34:51.322615+00	f83c4ea4-ae8c-4fe4-8a71-d0acf89a5f63	10	17	final	2026-12-29 04:34:51.322615+00	\N
+4adf9879-b882-496a-96a8-6951c35b3790	2026-12-29 04:34:51.322615+00	c26c28bd-1a58-4854-9c41-fe9451e66b6e	30	24	final	2026-12-29 04:34:51.322615+00	\N
+8e81cc0d-6d43-45d7-b997-02d56c9cbc96	2026-12-29 04:34:51.322615+00	1f44637d-e4ce-4f88-9e80-c5d8fd450d2d	9	20	final	2026-12-29 04:34:51.322615+00	\N
+73d50697-b127-4d91-b919-88c63ab6b258	2026-12-29 04:34:51.322615+00	68eeabb0-c555-40ca-8d40-3afbac60e102	10	16	final	2026-12-29 04:34:51.322615+00	\N
+593cd2e8-d641-4f97-8a17-0d42d061d14b	2026-12-29 04:34:51.322615+00	76ff81a2-0471-41d0-b88e-14e88f561095	0	34	final	2026-12-29 04:34:51.322615+00	\N
+d498401c-2704-4076-b464-632bc26c15b5	2026-12-29 04:34:51.322615+00	805f1a1b-7599-46a6-b046-ffdbe7a5f474	22	20	final	2026-12-29 04:34:51.322615+00	\N
+ea07cee8-be84-4f03-a393-8b50cce444bd	2026-12-29 04:34:51.322615+00	aad9a316-0850-488b-a84e-d127ab7f4cd7	20	23	final	2026-12-29 04:34:51.322615+00	\N
+fa3d82e9-16b2-4d20-a77f-63f97dbe2d57	2026-12-29 04:34:51.322615+00	c7de386f-c158-4904-ab1b-5eb68fcd37e1	16	41	final	2026-12-29 04:34:51.322615+00	\N
+9f75f1f5-8a5c-4b71-9d32-826ad91356a3	2026-12-29 04:34:51.322615+00	ce74fb1c-e0ee-4aee-9a61-f0812ca55dcc	16	6	final	2026-12-29 04:34:51.322615+00	\N
+8b0ac0d1-08d9-447b-998c-41232c290ac8	2026-12-29 04:34:51.322615+00	677da67e-0a06-4be6-8b84-0d498b696a61	26	9	final	2026-12-29 04:34:51.322615+00	\N
+0332a37e-b077-4166-8ec6-867fddaccefc	2026-12-29 04:34:51.322615+00	13b10487-2738-41b8-a55c-284b159fdc1e	17	10	final	2026-12-29 04:34:51.322615+00	\N
+69a6bf42-5bb4-4931-a94d-75e8c57a58fd	2026-12-29 04:34:51.322615+00	6a8f3ed9-9c2c-4a85-9c58-c750c95af76b	41	23	final	2026-12-29 04:34:51.322615+00	\N
+f1da686a-67e3-4af8-9565-ea57b67172f0	2026-12-29 04:34:51.322615+00	e3c4e299-907e-45d2-854b-f54148a11572	13	20	final	2026-12-29 04:34:51.322615+00	\N
+40eb5e69-0da9-419b-87f4-b1b8e45e8121	2026-12-29 04:34:51.322615+00	98787498-e97e-4000-a374-3518676c2425	24	20	final	2026-12-29 04:34:51.322615+00	\N
+78c80807-0087-4335-970d-ba0382534f74	2026-12-29 04:34:51.322615+00	66171e10-63e9-4038-bdc5-70d26c4cca7a	19	21	final	2026-12-29 04:34:51.322615+00	\N
+119204ba-ee7c-4e5b-89de-accb84651fdb	2026-12-29 04:34:51.322615+00	8b8ad3b8-e490-470d-915d-cff059bf5c1b	17	13	final	2026-12-29 04:34:51.322615+00	\N
 \.
 
 
@@ -505,6 +537,6 @@ d7930840-a801-4d69-ba59-e47e45da638e	2026-12-22 12:23:10.210308+00	0e78cabc-20dc
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict QaZYwdNKPsuHGUqhXQqPgYCeJUgUtfEDua4UMJLn1v2n7dJgRYTQLJu8JlB5pJd
+-- \unrestrict NUhZOF31fB5zzfMRBh83QaqhDpqm1EuX2QBdDo8T6GWRXegYcecseT87Bh6SeGH
 
 RESET ALL;
